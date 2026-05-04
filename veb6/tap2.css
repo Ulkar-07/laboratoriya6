@@ -1,0 +1,35 @@
+button{
+    margin: 5px;
+}
+.Normal{
+    background-color: blue;
+    color: white;
+    border-radius: 3px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}
+.Outline{
+    background-color: white;
+    color: blue;
+    border-radius: 3px;
+    border: 1px solid blue;
+    height: 30px;
+    width: 70px;
+}
+.Ugur{
+    background-color: green;
+    color: white;
+    border-radius: 3px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}
+.Tehluke {
+    background-color: red;
+    color: white;
+    border-radius: 3px;
+    border: none;
+    height: 30px;
+    width: 70px;
+}

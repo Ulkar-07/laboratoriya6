@@ -1,0 +1,19 @@
+.product{
+    width: 100%;
+    background-color: rgb(12 12 110);
+    color: white;
+    border-collapse: collapse;
+}
+td{
+    color: black ;
+    background-color:white;
+    text-align: center;
+    height: 30px;
+}
+.badge{
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 5px;
+}
